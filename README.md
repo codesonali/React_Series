@@ -17,7 +17,7 @@ This repository contains the mini-projects and practical exercises I build while
 
 | Day | Project | Concepts Learned |
 |---|---|---|
-| Day 01 | Coming Soon | Coming Soon |
+| Day 01 | First React Component | Vite, JSX, Components, Import & Export |
 
 ## Tech Stack
 - React.js
