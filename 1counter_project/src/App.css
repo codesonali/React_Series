@@ -1,0 +1,107 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main page */
+body {
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: white;
+}
+
+/* Center container */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Counter card */
+.counter-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 30px;
+  background: #1f2937;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Heading */
+.counter-card h1 {
+  color:white;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #9ca3af;
+  margin-bottom: 30px;
+}
+
+/* Counter number */
+.counter-display {
+  font-size: 64px;
+  font-weight: bold;
+  color: #a78bfa;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  flex: 1;
+  padding: 13px 10px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.increase {
+  background: #7c3aed;
+}
+
+.decrease {
+  background: #374151;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  opacity: 0.85;
+}
+
+/* Reset button */
+.reset-btn {
+  margin-top: 18px;
+  padding: 10px 25px;
+  background: transparent;
+  border: 1px solid #6b7280;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background: #374151;
+}
+
+/* Footer */
+.footer {
+  margin-top: 30px;
+  color: #9ca3af;
+  font-size: 13px;
+}
