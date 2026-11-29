@@ -1,32 +1,23 @@
 # React Learning Journey
 
-Welcome to my React Learning Journey!
+Learning React through hands-on practice and daily mini-projects.
 
-This repository contains the mini-projects and practical exercises I build while learning React through a YouTube tutorial.
+## Daily Progress
 
-## What I'm Learning
-- React Fundamentals
-- JSX and Components
-- Props and State
-- React Hooks
-- Event Handling
-- React Router
-- API Integration
-
-## Daily Projects
-
-| Day | Project | Concepts Learned |
-|---|---|---|
-| Day 01 | First React Component | Vite, JSX, Components, Import & Export |
+| Day | Topics Covered |
+|---|---|
+| Day 01 | Vite Setup, JSX, Functional Components, Import & Export |
+| Day 02 | React.createElement(), JSX vs React.createElement(), Props, Children, createRoot() |
 
 ## Tech Stack
 - React.js
 - JavaScript
 - HTML5
 - CSS3
+- Vite
 - Git & GitHub
 
 ## Author
 Sonali Srivastava
 
-GitHub: [codesonali](https://github.com/codesonali)
+[GitHub Profile](https://github.com/codesonali)
