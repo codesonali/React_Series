@@ -8,7 +8,9 @@ Learning React through hands-on practice and daily mini-projects.
 |---|---|---|
 | Day 01 | First React Component | Vite Setup, JSX, Functional Components, Import & Export |
 | Day 02 | React Element Creation | React.createElement(), JSX vs React.createElement(), Props, Children, createRoot() |
-| Day 03 | Counter App | useState, State Management, Event Handling, Functional State Updates, Conditional Styling, CSS Animations, Responsive Design |
+| Day 03 | Counter App | useState, CSS Animations, Responsive Design |
+| Day 04 | Cards | Tailwind and vite configuration, Props handling|
+
 
 ## Tech Stack
 

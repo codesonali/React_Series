@@ -1,0 +1,15 @@
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background-color: rgb(38, 36, 36);
+}
+
+#root h1 {
+  width: fit-content;
+  background-color: #22c55e; /* slightly deeper green closer to the video */
+  padding: 0.75rem 1.5rem;
+}
