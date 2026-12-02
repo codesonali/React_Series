@@ -10,6 +10,7 @@ Learning React through hands-on practice and daily mini-projects.
 | Day 02 | React Element Creation | React.createElement(), JSX vs React.createElement(), Props, Children, createRoot() |
 | Day 03 | Counter App | useState, CSS Animations, Responsive Design |
 | Day 04 | Cards | Tailwind and vite configuration, Props handling|
+| Day 05 | Background Color Changer | useState, State Updates, onClick Events, Dynamic Inline Styling, Tailwind CSS, Interactive UI |
 
 
 ## Tech Stack
